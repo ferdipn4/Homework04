@@ -21,6 +21,7 @@ public class H1_main {
                 price = 4.00;
                 break;
                   
+                
             }
         System.out.println(price);
     }

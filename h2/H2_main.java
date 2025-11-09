@@ -8,6 +8,7 @@ public class H2_main {
         boolean c = false;
         int input= 10;
 
+        
         if (input == 10 || input == 11){
             x = true;
         } else {

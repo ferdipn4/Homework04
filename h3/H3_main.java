@@ -9,8 +9,6 @@ public class H3_main {
 
         fahrenheitFloat = celsiusZuFahrenheitFloat(celsiusFloat);
         fahrenheitDouble = celsiusZuFahrenheitDouble(celsiusDouble);
-        System.out.println(celsiusFloat + "°C in Fahrenheit (float): " + fahrenheitFloat + "°F");
-        System.out.println(celsiusDouble + "°C in Fahrenheit (double): " + fahrenheitDouble + "°F");
 
     }
 
